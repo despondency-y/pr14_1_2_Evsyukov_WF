@@ -1,0 +1,11 @@
+C:\Users\Ivan\Desktop\pr12\prakt12_Evsyukov_WF\prakt12_Evsyukov_WF\obj\Debug\prakt12_Evsyukov_WF.csproj.AssemblyReference.cache
+C:\Users\Ivan\Desktop\pr12\prakt12_Evsyukov_WF\prakt12_Evsyukov_WF\obj\Debug\prakt12_Evsyukov_WF.Form1.resources
+C:\Users\Ivan\Desktop\pr12\prakt12_Evsyukov_WF\prakt12_Evsyukov_WF\obj\Debug\prakt12_Evsyukov_WF.Properties.Resources.resources
+C:\Users\Ivan\Desktop\pr12\prakt12_Evsyukov_WF\prakt12_Evsyukov_WF\obj\Debug\prakt12_Evsyukov_WF.csproj.GenerateResource.cache
+C:\Users\Ivan\Desktop\pr12\prakt12_Evsyukov_WF\prakt12_Evsyukov_WF\obj\Debug\prakt12_Evsyukov_WF.csproj.CoreCompileInputs.cache
+C:\Users\Ivan\Desktop\pr12\prakt12_Evsyukov_WF\prakt12_Evsyukov_WF\bin\Debug\prakt12_Evsyukov_WF.exe.config
+C:\Users\Ivan\Desktop\pr12\prakt12_Evsyukov_WF\prakt12_Evsyukov_WF\bin\Debug\prakt12_Evsyukov_WF.exe
+C:\Users\Ivan\Desktop\pr12\prakt12_Evsyukov_WF\prakt12_Evsyukov_WF\bin\Debug\prakt12_Evsyukov_WF.pdb
+C:\Users\Ivan\Desktop\pr12\prakt12_Evsyukov_WF\prakt12_Evsyukov_WF\obj\Debug\prakt12_Evsyukov_WF.exe
+C:\Users\Ivan\Desktop\pr12\prakt12_Evsyukov_WF\prakt12_Evsyukov_WF\obj\Debug\prakt12_Evsyukov_WF.pdb
+C:\Users\Ivan\Desktop\pr12\prakt12_Evsyukov_WF\prakt12_Evsyukov_WF\obj\Debug\prakt12_Evsyukov_WF.exe.config
